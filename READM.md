@@ -29,3 +29,4 @@ The API does not require an API key. The game data and images come from [FreeToG
 - **GitHub Pages** to publish the website.
 
 ## Live Website
+[open Free Game FInder](https://salabili212.github.io/Free_Game_Finder/)
