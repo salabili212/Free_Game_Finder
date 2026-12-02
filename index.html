@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Free Game Finder</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+        <script src="games.js" defer></script>
+
+        <style>
+            .card-img-top {
+                aspect-ratio: 16 / 9;
+                object-fit: cover;
+            }
+
+            @media (hover: hover) {
+                .game-preview {
+                    display: none;
+                }
+
+                .card:hover .game-preview,
+                .card:focus-within .game-preview {
+                    display: block;
+                }
+            }
+        </style>
+    </head>
+
+    <body class="bg-dark text-light">
+        <header class="px-4 py-3 border-bottom">
+            <h1>Free Game Finder</h1>
+        </header>
+
+        <main class="container py-4">
+            <h2 class="text-center mb-4">Browse Free Games</h2>
+
+            <a class="btn btn-outline-light mb-3" href="details.html">Clicked Games</a>
+
+            <form id="searchForm" class="d-flex gap-2">
+                <input type="search" id="form-control" class="form-control"
+                    placeholder="Search by game title" aria-label="Search by game title">
+                <button type="submit" class="btn btn-primary">Search</button>
+            </form>
+
+            <p id="clickedMessage" class="mt-2 mb-0" role="status"></p>
+
+            <div id="gameList" class="row row-cols-1 row-cols-md-3 g-3 mt-3">
+                <div class="col">
+                    <div class="card bg-dark text-light border-secondary">
+                        <img src="image.png" class="card-img-top"
+                            alt="Astronaut standing on the Moon">
+
+                        <div class="card-body">
+                            <h3 class="h5">
+                                <button type="button"
+                                    class="details-link btn btn-link p-0 stretched-link text-reset text-decoration-none">
+                                    <span class="card-title">Moonbase Run</span>
+                                </button>
+                            </h3>
+
+                            <p class="card-text">Shooter · PC</p>
+                            <p class="game-preview"></p>
+
+                            <a class="game-link btn btn-primary btn-sm position-relative z-2">Visit Game</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </body>
+</html>
